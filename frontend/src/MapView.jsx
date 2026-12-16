@@ -1,3 +1,4 @@
+import React, { useEffect } from "react";
 
 import {
   MapContainer,
@@ -8,7 +9,6 @@ import {
   useMap,
 } from "react-leaflet";
 
-import { useEffect } from "react";
 import "leaflet/dist/leaflet.css";
 
 function FitRoutes({ routes }) {
