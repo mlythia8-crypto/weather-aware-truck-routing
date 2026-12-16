@@ -1,0 +1,9 @@
+
+pandas
+numpy
+requests
+folium
+networkx
+matplotlib
+Django>=6.1,<7.0
+django-cors-headers>=4.7,<5.0
